@@ -40,7 +40,9 @@ title: "Mentoring & Teaching resources"
 
 ## Teaching materials
 
-* [Reactividade química (I)](Master_2026.html){target="_blank"}, Máster Oceanografía, Universidade de Vigo, December 2026.
+* [Reactividade química (I) - basic](Master_2026.html){target="_blank"}, Máster Oceanografía, Universidade de Vigo, December 2026.
+
+* [Reactividade química (II) - fluxes](pySeaFlux_SanSimon_SS5.html){target="_blank"}, Máster Oceanografía, Universidade de Vigo, December 2026.
 
 * [ECOI_P2](app_alumnos.txt){target="_blank"}, Práctica 2, Ecología I. Muestreo de poblaciones naturales: estimación del tamaño poblacional y de la distribución espacial. Grado en Biología, UVIGO, Octubre 2022.
 
